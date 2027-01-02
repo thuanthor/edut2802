@@ -1,0 +1,35 @@
+const glyphs = {
+ home:'M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z',
+ book:'M12 6C9 4 6 4 2 4v15q5-1 10 1 5-2 10-1V4c-4 0-7 0-10 2v14',
+ pen:'M13 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8M10 14l1-4 8-8 3 3-8 8-4 1Zm7-10 3 3',
+ exam:'M9 4H6q-2 0-2 2v14q0 2 2 2h12q2 0 2-2V6q0-2-2-2h-3M9 2h6v4H9zM8 11h8m-8 4h5',
+ library:'M3 3v18M8 3v18M12 4l1 16m3-16 5 16',
+ sun:'M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19',
+ moon:'M20.8 14.5A9.2 9.2 0 0 1 9.5 3.2a9.2 9.2 0 1 0 11.3 11.3Z',
+ search:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Zm-2 5.5 5 5',
+ cap:'M1.5 9 12 4l10.5 5L12 14zM5 11v5q7 5 14 0v-5m3-1v6',
+ user:'M16 7.5a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM5 20a7 6 0 0 1 14 0',
+ arrow:'M3 12h17m-7-7 7 7-7 7',
+ right:'m9 6 6 6-6 6',
+ left:'m15 6-6 6 6 6',
+ save:'M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z',
+ layers:'M2 7l10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5',
+ bulb:'M9 18c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zm0 3h6M12 17v-6m-2-2 2 2 2-2',
+ dialog:'M13 14H8l-5 3V6q0-2 2-2h10q2 0 2 2v2m-7 6v3q0 2 2 2h5l4 3V10q0-2-2-2h-7q-2 0-2 2z',
+ board:'M3 3h18v13H3zM12 16v5m-5 0 5-5 5 5M7 12l3-3 3 2 4-4',
+ target:'M21 10a9 9 0 1 1-7-7M17 11a5 5 0 1 1-4-4M12 12l6-6m-1 1V4l4-3v3h2l-3 3z',
+ check:'m5 12 4 4L19 6',
+ tick:'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM8 12l3 3 5-6',
+ quiz:'M4 5h7a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM7 5V3l13 1 2 14-7 1m-9-6 2 2 4-5',
+ time:'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM12 7v5l3 2',
+ close:'M5 5l14 14M19 5 5 19',
+ up:'M6 18 18 6M6 6h12v12',
+ download:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',
+ file:'M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h5',
+ play:'M8 5v14l11-7z',
+ bolt:'M14 2 4 14h7l-1 8 10-13h-7z',
+ list:'M3 5h1m4 0h13M3 12h1m4 0h13M3 19h1m4 0h13'
+}
+function icon(name,size=20,solid=false) {
+ return '<svg aria-hidden="true" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="'+(solid?'currentColor':'none')+'" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+glyphs[name]+'"/></svg>'
+}
